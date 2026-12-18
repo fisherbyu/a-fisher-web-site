@@ -10,6 +10,8 @@ const nextConfig = {
         serverActions: { bodySizeLimit: '30mb' },
         // Admin routes pass through proxy.ts, which buffers bodies up to this size
         proxyClientMaxBodySize: '30mb',
+        // Next 16.5+: don't write upgrade reminders into AGENTS.md on next dev / next build
+        agentUpgrade: false,
     },
     images: {
         remotePatterns: [{
